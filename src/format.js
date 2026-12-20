@@ -1,4 +1,5 @@
-const chalk = require('chalk');
+// chalk 6 is ESM-only; from CommonJS the default export is exposed as `default`.
+const { default: chalk } = require('chalk');
 const format = require('date-fns/format');
 
 function statusBadge(invoice) {
