@@ -1,4 +1,6 @@
-const chalk = require('chalk');
+// chalk 6 is ESM-only; requiring it from CommonJS yields the module namespace,
+// so the default export is the Chalk instance.
+const chalk = require('chalk').default;
 const format = require('date-fns/format');
 
 function statusBadge(invoice) {
