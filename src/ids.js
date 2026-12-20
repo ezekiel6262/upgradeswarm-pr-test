@@ -1,4 +1,4 @@
-const uuidv4 = require('uuid/v4');
+const { v4: uuidv4 } = require('uuid');
 
 /** Short, prefixed invoice id, e.g. inv_3f2a9c0d1e4b */
 function newInvoiceId() {
