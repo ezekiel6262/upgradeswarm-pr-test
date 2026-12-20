@@ -1,4 +1,5 @@
-const fetch = require('node-fetch');
+// node-fetch v3 is ESM-only, so it is loaded lazily via dynamic import().
+const fetch = (...args) => import('node-fetch').then(({ default: fetch }) => fetch(...args));
 const axios = require('axios');
 
 /** Fetch an FX rate with node-fetch (legacy path). */

@@ -8,7 +8,8 @@ function parseCli(argv) {
     .option('-c, --currency <code>', 'default currency', 'USD')
     .option('-v, --verbose', 'verbose logging')
     .parse(argv);
-  return { port: program.port, currency: program.currency, verbose: !!program.verbose };
+  const { port, currency, verbose } = program.opts();
+  return { port, currency, verbose: !!verbose };
 }
 
 module.exports = { parseCli };
