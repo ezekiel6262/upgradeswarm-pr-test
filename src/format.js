@@ -1,4 +1,5 @@
-const chalk = require('chalk');
+// chalk 6 is ESM-only; Node's require(esm) returns the module namespace.
+const { default: chalk } = require('chalk');
 const format = require('date-fns/format');
 
 function statusBadge(invoice) {
