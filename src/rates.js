@@ -1,8 +1,9 @@
-const fetch = require('node-fetch');
 const axios = require('axios');
 
 /** Fetch an FX rate with node-fetch (legacy path). */
 async function getRate(baseUrl, from, to) {
+  // node-fetch v3 is ESM-only, so load it with a dynamic import.
+  const { default: fetch } = await import('node-fetch');
   const res = await fetch(`${baseUrl}/rate?from=${from}&to=${to}`);
   if (!res.ok) throw new Error(`rate service returned ${res.status}`);
   const body = await res.json();
