@@ -24,3 +24,4 @@ jobs:
       - uses: ezekiel6262/upgradeswarm@main
         with:
           api-key: ${{ secrets.NEXUS_API_KEY }}
+# run 2: verify the error when PR creation is blocked
