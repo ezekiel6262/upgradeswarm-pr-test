@@ -1,4 +1,4 @@
-const chalk = require('chalk');
+const { default: chalk } = require('chalk');
 const format = require('date-fns/format');
 
 function statusBadge(invoice) {
