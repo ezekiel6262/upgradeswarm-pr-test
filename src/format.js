@@ -1,12 +1,12 @@
 const { default: chalk } = require('chalk');
-const format = require('date-fns/format');
+const { format } = require('date-fns');
 
 function statusBadge(invoice) {
   return invoice.paid ? chalk.green('PAID') : chalk.red.bold('DUE');
 }
 
 function dueDate(invoice) {
-  return format(invoice.dueAt, 'YYYY-MM-DD');
+  return format(invoice.dueAt, 'yyyy-MM-dd');
 }
 
 function line(invoice) {
